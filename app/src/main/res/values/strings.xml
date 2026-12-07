@@ -392,6 +392,15 @@
     <string name="ppc_genre_action">Action / Shooter</string>
     <string name="ppc_genre_strategy">Strategy / Mouse</string>
     <string name="ppc_genre_platformer">Arcade / Platformer</string>
+    <string name="ppc_edit_controls">Edit controls &amp; mapping</string>
+    <string name="ppc_reset_controls">Reset controls to game type</string>
+    <string name="ppc_controls_own_hint">These controls are only for %1$s. Tap Controls Editor to move or add buttons. Connect a gamepad to map its buttons under External Controllers.</string>
+    <string name="ppc_controls_error">Couldn\'t create controls for this game.</string>
+    <string name="ppc_controls_reset_done">Controls reset to the %1$s layout.</string>
+    <string name="ppc_genre_fighting">Fighting</string>
+    <string name="ppc_genre_rpg">RPG / Adventure</string>
+    <string name="ppc_genre_sim">Flight / Driving sim</string>
+    <string name="ppc_genre_neogeo">Neo Geo / Arcade emulator</string>
     <string name="ppc_genre_gamepad">Gamepad / Sports</string>
     <string name="ppc_genre_none">No on-screen controls</string>
     <string name="ppc_play">Play</string>

@@ -10,7 +10,13 @@ import com.winlator.container.ContainerManager;
 import com.winlator.container.Shortcut;
 import com.winlator.core.FileUtils;
 import com.winlator.core.WineUtils;
+import com.winlator.inputcontrols.ControlsProfile;
+import com.winlator.inputcontrols.InputControlsManager;
 import com.winlator.win32.PEParser;
+
+import org.json.JSONArray;
+import org.json.JSONException;
+import org.json.JSONObject;
 
 import java.io.File;
 import java.io.FileOutputStream;
@@ -27,6 +33,7 @@ import java.util.Locale;
  *   ppcCover   - path of the cover image chosen by the user
  *   ppcGameDir - folder the app copied the game into (deleted with the game)
  *   ppcAddedAt - import time, for sorting
+ *   ppcOwnControls - "1" when controlsProfile is this game's own copy (made by "Edit controls")
  */
 public class GameLibrary {
     public static final String EXTRA_GENRE = "ppcGenre";
@@ -34,6 +41,9 @@ public class GameLibrary {
     public static final String EXTRA_GAME_DIR = "ppcGameDir";
     public static final String EXTRA_ADDED_AT = "ppcAddedAt";
     public static final String EXTRA_CONTROLS_PROFILE = "controlsProfile";
+    public static final String EXTRA_OWN_CONTROLS = "ppcOwnControls";
+    /** Games' own controls get ids from here up, so they never clash with the preset layouts (101-199). */
+    static final int FIRST_GAME_PROFILE_ID = 1001;
 
     public static class Game {
         public final Shortcut shortcut;
@@ -169,6 +179,8 @@ public class GameLibrary {
     }
 
     public void setGenre(Game game, GameGenre genre) {
+        // A new type means that type's layout; the game's edited copy would no longer match.
+        deleteOwnControls(game);
         game.shortcut.putExtra(EXTRA_GENRE, genre.name());
         game.shortcut.putExtra(EXTRA_CONTROLS_PROFILE, genre.profileId > 0 ? String.valueOf(genre.profileId) : null);
         game.shortcut.saveData();
@@ -229,7 +241,81 @@ public class GameLibrary {
         try { File root = GameImporter.getGamesRoot(game.shortcut.container).getCanonicalFile(); File canonical = dir.getCanonicalFile(); return dir.isDirectory() && canonical.getPath().startsWith(root.getPath()+File.separator) && !FileUtils.isSymlink(dir) ? canonical : null; } catch (IOException e) { return null; }
     }
 
+    public static boolean hasOwnControls(Game game) {
+        // The id check matters: other screens can switch the game to a shared layout without clearing the flag.
+        return game.shortcut.getExtra(EXTRA_OWN_CONTROLS).equals("1")
+            && parseInt(game.shortcut.getExtra(EXTRA_CONTROLS_PROFILE)) >= FIRST_GAME_PROFILE_ID;
+    }
+
+    /**
+     * Returns the id of this game's own controls profile, making it first from the layout the game uses now
+     * (or an empty layout), so editing it never changes other games. Returns 0 when it can't be written.
+     */
+    public int ensureOwnControls(Game game) {
+        int currentId = parseInt(game.shortcut.getExtra(EXTRA_CONTROLS_PROFILE));
+        if (hasOwnControls(game) && currentId > 0 && ControlsProfile.getProfileFile(context, currentId).isFile()) return currentId;
+
+        File profilesDir = InputControlsManager.getProfilesDir(context);
+        int newId = FIRST_GAME_PROFILE_ID;
+        File[] files = profilesDir.listFiles();
+        if (files != null) {
+            for (File file : files) {
+                int id = parseInt(file.getName().replaceAll("[^0-9]", ""));
+                if (id >= newId) newId = id + 1;
+            }
+        }
+
+        try {
+            JSONObject data;
+            File source = currentId > 0 ? ControlsProfile.getProfileFile(context, currentId) : null;
+            if (source != null && source.isFile()) data = new JSONObject(FileUtils.readString(source));
+            else {
+                data = new JSONObject();
+                data.put("cursorSpeed", 1);
+                data.put("elements", new JSONArray());
+            }
+            data.put("id", newId);
+            data.put("name", game.getName() + " (game controls)");
+            if (data.has("template")) data.remove("template");
+            if (!FileUtils.writeString(ControlsProfile.getProfileFile(context, newId), data.toString())) return 0;
+        }
+        catch (JSONException e) {
+            return 0;
+        }
+
+        game.shortcut.putExtra(EXTRA_CONTROLS_PROFILE, String.valueOf(newId));
+        game.shortcut.putExtra(EXTRA_OWN_CONTROLS, "1");
+        game.shortcut.saveData();
+        return newId;
+    }
+
+    /** Throws away the game's own controls and goes back to its type's layout. */
+    public void resetControls(Game game) {
+        deleteOwnControls(game);
+        GameGenre genre = game.genre;
+        game.shortcut.putExtra(EXTRA_CONTROLS_PROFILE, genre.profileId > 0 ? String.valueOf(genre.profileId) : null);
+        game.shortcut.saveData();
+    }
+
+    private void deleteOwnControls(Game game) {
+        if (!hasOwnControls(game)) return;
+        int id = parseInt(game.shortcut.getExtra(EXTRA_CONTROLS_PROFILE));
+        // Only ever delete a copy made for a game, never a preset or a profile the user made in Input Controls.
+        if (id >= FIRST_GAME_PROFILE_ID) ControlsProfile.getProfileFile(context, id).delete();
+        game.shortcut.putExtra(EXTRA_OWN_CONTROLS, null);
+    }
+
+    private static int parseInt(String text) {
+        try {
+            return Integer.parseInt(text.trim());
+        }
+        catch (NumberFormatException e) {
+            return 0;
+        }
+    }
+
     public void removeGame(Game game, boolean deleteFiles) {
+        deleteOwnControls(game);
         File cover = game.getCoverFile();
         if (cover != null) { try { if (cover.getCanonicalFile().getParentFile().equals(new File(context.getFilesDir(), "pocket/covers").getCanonicalFile())) cover.delete(); } catch (IOException ignored) {} }
         if (deleteFiles) {

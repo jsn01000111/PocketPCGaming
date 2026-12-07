@@ -4,7 +4,7 @@ import com.winlator.R;
 
 /**
  * Game types used to pick an on-screen controls layout automatically.
- * Each type maps to a controls profile id. Ids 101-104 are installed by {@link PresetControls}
+ * Each type maps to a controls profile id. Ids 101-108 are installed by {@link PresetControls}
  * from assets/pocket/profiles; id 3 is Winlator's built-in "Virtual Gamepad" profile.
  */
 public enum GameGenre {
@@ -12,6 +12,10 @@ public enum GameGenre {
     ACTION(R.string.ppc_genre_action, 102),
     STRATEGY(R.string.ppc_genre_strategy, 103),
     PLATFORMER(R.string.ppc_genre_platformer, 104),
+    FIGHTING(R.string.ppc_genre_fighting, 105),
+    RPG(R.string.ppc_genre_rpg, 106),
+    SIM(R.string.ppc_genre_sim, 107),
+    NEOGEO(R.string.ppc_genre_neogeo, 108),
     GAMEPAD(R.string.ppc_genre_gamepad, 3),
     NONE(R.string.ppc_genre_none, 0);
 
