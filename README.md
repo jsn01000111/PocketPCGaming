@@ -39,11 +39,18 @@ external monitor play and tools for games that show a black screen.
 | Steam compatibility: optional Steam API stand-in so installed Steam games start without the Steam client (you add the DLLs yourself, see below) | `pocket/steam/SteamCompat.java` |
 | Touch controls hide when a Bluetooth controller or keyboard connects; optional tilt steering | `pocket/TouchControlsAutoHider.java`, `pocket/TiltSteering.java` |
 
+## Download
+
+Get the latest APK from [Releases](https://github.com/jsn01000111/PocketPCGaming/releases). Android 8+, 64-bit (arm64).
+It replaces Winlator on the phone (same package name), so back up your Winlator games first.
+
 ## Build
 
 1. Android Studio (Ladybug or newer) → **Open** → this folder.
 2. Let Gradle sync. Accept the prompts to install NDK `24.0.8215888` and CMake `3.22.1`.
 3. Select `app` → **Run**, or *Build → Build APK(s)*. Only `arm64-v8a` is built.
+
+To build and publish a signed release APK, see [`RELEASING.md`](RELEASING.md).
 
 The first launch unpacks the Windows system (1–2 minutes).
 
