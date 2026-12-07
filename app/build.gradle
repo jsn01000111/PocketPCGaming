@@ -68,6 +68,14 @@ android {
 
     ndkVersion '24.0.8215888'
 
+    // Pocket PC Gaming: libfluidsynth.so (MIDI music, and the controls editor's note list) needs the NDK's
+    // OpenMP runtime libomp.so, which isn't in jniLibs. The copyLibomp task below adds it to the APK.
+    sourceSets {
+        main {
+            jniLibs.srcDirs += ["$buildDir/generated/libomp/jniLibs"]
+        }
+    }
+
     externalNativeBuild {
         cmake {
             version '3.22.1'
@@ -99,3 +107,17 @@ dependencies {
     implementation 'org.jetbrains.kotlin:kotlin-stdlib'
     implementation 'com.google.protobuf:protobuf-java:4.31.1'
 }
+
+// Pocket PC Gaming: copy libomp.so for arm64 from the NDK (see sourceSets above).
+tasks.register('copyLibomp', Copy) {
+    def prebuilt = "${android.ndkDirectory}/toolchains/llvm/prebuilt"
+    from(fileTree(dir: prebuilt, includes: ['*/lib64/clang/*/lib/linux/aarch64/libomp.so',
+                                           '*/lib/clang/*/lib/linux/aarch64/libomp.so']).files)
+    into "$buildDir/generated/libomp/jniLibs/arm64-v8a"
+    doLast {
+        if (!file("$buildDir/generated/libomp/jniLibs/arm64-v8a/libomp.so").exists()) {
+            logger.warn("Pocket PC Gaming: libomp.so not found in the NDK; MIDI music won't work.")
+        }
+    }
+}
+tasks.named('preBuild') { dependsOn 'copyLibomp' }

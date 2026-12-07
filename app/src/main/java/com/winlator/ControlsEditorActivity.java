@@ -430,13 +430,22 @@ public class ControlsEditorActivity extends AppCompatActivity implements View.On
     }
 
     private void loadNoteSpinner(final ControlElement element, Spinner spinner) {
-        String[] notes = MIDIHandler.getNotes();
+        String[] notes;
+        try {
+            notes = MIDIHandler.getNotes();
+        }
+        catch (LinkageError e) {
+            // Pocket PC Gaming: the MIDI library couldn't load (e.g. missing libomp.so). Only MIDI-key
+            // buttons need these notes; don't let it close the whole editor.
+            notes = new String[]{element.getText()};
+        }
+        final String[] noteList = notes;
         spinner.setAdapter(new ArrayAdapter<>(this, android.R.layout.simple_spinner_dropdown_item, notes));
         AppUtils.setSpinnerSelectionFromValue(spinner, element.getText());
         spinner.setOnItemSelectedListener(new AdapterView.OnItemSelectedListener() {
             @Override
             public void onItemSelected(AdapterView<?> parent, View view, int position, long id) {
-                element.setText(notes[position]);
+                element.setText(noteList[position]);
                 profile.save();
                 inputControlsView.invalidate();
             }
