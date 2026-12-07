@@ -1,6 +1,6 @@
 # Changelog
 
-## v1.3.0 — External Display Edition (first public release) (ChatGPT, tested by jsn01000111)
+## v1.3 — External Display Edition (ChatGPT, tested by jsn01000111)
 - External Display Manager: scan displays, 15-second colour test, preferred monitor.
 - Safer external presentation handling (no double presentations, clean dismiss on disconnect).
 
