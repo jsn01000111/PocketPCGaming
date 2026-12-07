@@ -36,6 +36,7 @@ external monitor play and tools for games that show a black screen.
 | Runtime Manager (bundled Windows components), Engine Manager (device checks, Windows desktop for installers) | `pocket/CompatibilityTools.java` |
 | Performance presets, DXVK FPS limit, FPS HUD, launch history, saved working configuration | `pocket/PocketGameSettings.java` |
 | Last game log is kept after a game closes (`Documents/Winlator/last-game-log.txt`) | `widget/LogView.java` |
+| If the app itself crashes, the error is saved to `Documents/Winlator/crash-log.txt` for bug reports | `pocket/CrashLogger.java` |
 | **Steam**: sign in with Steam Guard, browse your Windows games with covers, download and install them | `pocket/steam/*` |
 | Steam compatibility: optional Steam API stand-in so installed Steam games start without the Steam client (you add the DLLs yourself, see below) | `pocket/steam/SteamCompat.java` |
 | Touch controls hide when a Bluetooth controller or keyboard connects; optional tilt steering | `pocket/TouchControlsAutoHider.java`, `pocket/TiltSteering.java` |
