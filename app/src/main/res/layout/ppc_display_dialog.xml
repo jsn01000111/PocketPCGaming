@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:id="@+id/LLContent"
+        android:layout_width="340dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingLeft="8dp"
+        android:paddingRight="8dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/ppc_resolution" />
+
+        <Spinner
+            android:id="@+id/SResolution"
+            style="@style/ComboBox"
+            android:layout_width="match_parent" />
+
+        <LinearLayout
+            android:id="@+id/LLQuality"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/ppc_quality" />
+
+            <Spinner
+                android:id="@+id/SQuality"
+                style="@style/ComboBox"
+                android:layout_width="match_parent" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/TVResolutionPreview"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:textColor="?attr/colorAccent"
+            android:textSize="13sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="@string/ppc_scaling" />
+
+        <Spinner
+            android:id="@+id/SScaling"
+            style="@style/ComboBox"
+            android:layout_width="match_parent" />
+
+        <CheckBox
+            android:id="@+id/CBFillScreen"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/ppc_fill_screen" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="32dp"
+            android:text="@string/ppc_fill_screen_hint"
+            android:textColor="?attr/colorSecondaryText"
+            android:textSize="12sp" />
+
+        <CheckBox
+            android:id="@+id/CBSharpPixels"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="@string/ppc_sharp_pixels" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="32dp"
+            android:text="@string/ppc_sharp_pixels_hint"
+            android:textColor="?attr/colorSecondaryText"
+            android:textSize="12sp" />
+    </LinearLayout>
+</ScrollView>

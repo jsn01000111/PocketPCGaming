@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/menu_item_ppc_play" android:title="@string/ppc_play" />
+    <item android:id="@+id/menu_item_ppc_type" android:title="@string/ppc_change_type" />
+    <item android:id="@+id/menu_item_ppc_display" android:title="@string/ppc_display_settings" />
+    <item android:id="@+id/menu_item_ppc_cover" android:title="@string/ppc_set_cover" />
+    <item android:id="@+id/menu_item_ppc_steam_compat" android:title="@string/ppc_steam_compat" />
+    <item android:id="@+id/menu_item_ppc_settings" android:title="@string/ppc_game_settings" />
+    <item android:id="@+id/menu_item_ppc_remove" android:title="@string/ppc_remove_game" />
+</menu>

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shown on the phone while the game plays on an external monitor. Only the top bar takes touches;
+     the rest of the screen stays a touchpad (and shows the on-screen controls, if any). -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:id="@+id/LLCompanionBar"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/ppc_companion_bar_height"
+        android:layout_gravity="top"
+        android:background="#e60b1220"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingLeft="12dp"
+        android:paddingRight="12dp">
+
+        <ImageView
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:src="@drawable/ppc_icon_monitor" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="8dp"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="@string/ppc_monitor_mode_title"
+            android:textColor="#e2e8f0"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/BTCompanionEsc"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:layout_marginLeft="6dp"
+            android:background="@drawable/ppc_companion_button"
+            android:minWidth="56dp"
+            android:text="Esc"
+            android:textAllCaps="false"
+            android:textColor="#e2e8f0" />
+
+        <Button
+            android:id="@+id/BTCompanionKeyboard"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:layout_marginLeft="6dp"
+            android:background="@drawable/ppc_companion_button"
+            android:paddingLeft="12dp"
+            android:paddingRight="12dp"
+            android:text="@string/ppc_keyboard"
+            android:textAllCaps="false"
+            android:textColor="#e2e8f0" />
+
+        <Button
+            android:id="@+id/BTCompanionMenu"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:layout_marginLeft="6dp"
+            android:background="@drawable/ppc_companion_button"
+            android:paddingLeft="12dp"
+            android:paddingRight="12dp"
+            android:text="@string/ppc_menu"
+            android:textAllCaps="false"
+            android:textColor="#e2e8f0" />
+
+        <Button
+            android:id="@+id/BTCompanionExit"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:layout_marginLeft="6dp"
+            android:background="@drawable/ppc_companion_button"
+            android:paddingLeft="12dp"
+            android:paddingRight="12dp"
+            android:text="@string/ppc_exit_game"
+            android:textAllCaps="false"
+            android:textColor="#f87171" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:padding="24dp"
+        android:text="@string/ppc_monitor_touchpad_hint"
+        android:textColor="#475569"
+        android:textSize="14sp" />
+</FrameLayout>

@@ -1,0 +1,8 @@
+<resources>
+    <style name="PocketCompatibilityDialog" parent="android:style/Theme.Material.Dialog.Alert">
+        <item name="android:colorAccent">#2DD4BF</item>
+        <item name="android:colorBackground">#151F2C</item>
+        <item name="android:textColorPrimary">#F1F5F9</item>
+        <item name="android:textColorSecondary">#A8B6C8</item>
+    </style>
+</resources>

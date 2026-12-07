@@ -1,0 +1,34 @@
+# Android Studio / Gradle
+*.iml
+.gradle/
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+/app/.cxx/
+.idea/
+.DS_Store
+
+# Machine-specific: contains the SDK path on your computer
+local.properties
+
+# Signing keys and passwords: never publish these
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+
+# Built apps
+*.apk
+*.aab
+/app/release/
+/app/debug/
+
+# Steam API stand-in DLLs: users add them themselves (see README)
+app/src/main/assets/pocket/goldberg/*.dll
+
+# Logs and crash files
+*.log
+last-game-log.txt
+box64-*.txt

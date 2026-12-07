@@ -1,0 +1,25 @@
+# Changelog
+
+## v1.3 — External Display Edition (ChatGPT, tested by jsn01000111)
+- External Display Manager: scan displays, 15-second colour test, preferred monitor.
+- Safer external presentation handling (no double presentations, clean dismiss on disconnect).
+
+## v1.2 — Smart Compatibility & Performance (ChatGPT)
+- Categorised dark Game settings menu.
+- Performance presets, DXVK FPS limit, FPS HUD, device memory/thermal status.
+- Controller settings: layout selection, physical button → keyboard mapping, export/import.
+- Launch history and saved working configuration.
+
+## v1.1 — Game Compatibility Edition (ChatGPT)
+- Compatibility / black screen profiles (Classic DX9, WineD3D recovery, OpenGL/VirGL fallback, Vortek, DX12) with backup and restore.
+- Runtime Manager and Engine Manager.
+- Safer file deletion, graphics driver setting validation, bounded GPU check.
+- Confirmed working: Counter-Strike 1.6 (local) and GTA San Andreas (Steam) with the OpenGL/VirGL fallback.
+
+## v1.0 — First release (Claude, tested by jsn01000111)
+- Game Library, import from folder / .zip / .7z / .exe, main .exe and game type detection.
+- Racing, Action, Strategy and Platformer on-screen controls chosen by game type.
+- External monitor mode with phone control panel; Bluetooth mouse, keyboard and controllers.
+- Resolution & display settings per game.
+- Steam: sign-in with Steam Guard, library with covers, download and install, Steam compatibility stand-in.
+- Last game log kept after a game closes.

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pocket PC Gaming launcher foreground: a controller in front of a small monitor -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- monitor -->
+    <path
+        android:fillColor="#2F5A8A"
+        android:pathData="M33,32 H75 A4,4 0 0 1 79,36 V60 A4,4 0 0 1 75,64 H33 A4,4 0 0 1 29,60 V36 A4,4 0 0 1 33,32 Z"/>
+    <path
+        android:fillColor="#0B1220"
+        android:pathData="M33,36 H75 V58 H33 Z"/>
+    <path
+        android:fillColor="#2F5A8A"
+        android:pathData="M50,64 H58 V68 H50 Z"/>
+    <!-- controller body -->
+    <path
+        android:fillColor="#22D3EE"
+        android:pathData="M38,56 H70 C76,56 79,61 80,67 L82,76 C83,81 77,83 74,79 L69,72 H39 L34,79 C31,83 25,81 26,76 L28,67 C29,61 32,56 38,56 Z"/>
+    <!-- d-pad -->
+    <path
+        android:fillColor="#0B1220"
+        android:pathData="M38,61 H41 V64 H44 V67 H41 V70 H38 V67 H35 V64 H38 Z"/>
+    <!-- buttons -->
+    <path
+        android:fillColor="#0B1220"
+        android:pathData="M68,62 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0 M72,66 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0"/>
+</vector>

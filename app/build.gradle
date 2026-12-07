@@ -1,0 +1,73 @@
+apply plugin: 'com.android.application'
+
+android {
+    namespace 'com.winlator'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.winlator'
+        minSdkVersion 26
+        targetSdkVersion 28
+        versionCode 33
+        versionName "1.0.0 (Winlator 11.2)"
+    }
+
+    buildTypes {
+        debug {
+            // Pocket PC Gaming: no shrinking in test builds. It's slower to build and the Steam libraries
+            // (JavaSteam, protobuf, Kotlin) need keep rules; release builds below still shrink.
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+
+            ndk {
+                abiFilters 'arm64-v8a'
+            }
+        }
+    }
+
+
+    // Steam libraries ship duplicate metadata files; they're not needed in the APK.
+    packaging {
+        resources {
+            excludes += ['META-INF/INDEX.LIST', 'META-INF/DEPENDENCIES', 'META-INF/io.netty.versions.properties',
+                         'META-INF/versions/9/OSGI-INF/MANIFEST.MF', 'META-INF/LICENSE.md', 'META-INF/LICENSE-notice.md',
+                         'META-INF/NOTICE.md']
+        }
+        jniLibs {
+            useLegacyPackaging true
+        }
+    }
+
+    ndkVersion '24.0.8215888'
+
+    externalNativeBuild {
+        cmake {
+            version '3.22.1'
+            path 'src/main/cpp/CMakeLists.txt'
+        }
+    }
+    lint {
+        checkReleaseBuilds false
+    }
+}
+
+dependencies {
+    testImplementation 'junit:junit:4.13.2'
+    implementation 'androidx.appcompat:appcompat:1.4.0'
+    implementation 'androidx.preference:preference:1.2.1'
+    implementation 'com.google.android.material:material:1.4.0'
+    implementation 'com.github.luben:zstd-jni:1.5.2-3@aar'
+    implementation 'org.tukaani:xz:1.12'
+    implementation 'org.apache.commons:commons-compress:1.28.0'
+    implementation 'androidx.lifecycle:lifecycle-process:2.5.1'
+
+    // Pocket PC Gaming: Steam sign-in and library (JavaSteam, MIT license, https://github.com/Longi94/JavaSteam)
+    implementation 'in.dragonbra:javasteam:1.8.0'
+    implementation 'in.dragonbra:javasteam-depotdownloader:1.8.0'
+    // Crypto provider JavaSteam uses on Android (Android 9+ removed the built-in one it needs)
+    implementation 'com.madgag.spongycastle:prov:1.58.0.0'
+    // Keep every Kotlin library on one version (JavaSteam is written partly in Kotlin)
+    implementation platform('org.jetbrains.kotlin:kotlin-bom:2.2.21')
+    implementation 'org.jetbrains.kotlin:kotlin-stdlib'
+    implementation 'com.google.protobuf:protobuf-java:4.31.1'
+}

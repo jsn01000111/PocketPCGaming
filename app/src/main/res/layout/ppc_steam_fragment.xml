@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Signed out: sign-in form -->
+    <ScrollView
+        android:id="@+id/SVSignIn"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <ImageView
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:src="@drawable/ppc_icon_cloud" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="@string/ppc_steam_sign_in_title"
+                android:textColor="?attr/colorPrimaryText"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="center"
+                android:maxWidth="360dp"
+                android:text="@string/ppc_steam_sign_in_subtitle"
+                android:textColor="?attr/colorSecondaryText"
+                android:textSize="14sp" />
+
+            <EditText
+                android:id="@+id/ETSteamUsername"
+                style="@style/EditText"
+                android:layout_width="320dp"
+                android:layout_marginTop="20dp"
+                android:hint="@string/ppc_steam_username"
+                android:importantForAutofill="yes"
+                android:autofillHints="username"
+                android:inputType="text|textNoSuggestions" />
+
+            <EditText
+                android:id="@+id/ETSteamPassword"
+                style="@style/EditText"
+                android:layout_width="320dp"
+                android:layout_marginTop="8dp"
+                android:hint="@string/ppc_steam_password"
+                android:importantForAutofill="yes"
+                android:autofillHints="password"
+                android:inputType="textPassword" />
+
+            <Button
+                android:id="@+id/BTSteamSignIn"
+                style="@style/ButtonPositive"
+                android:layout_width="320dp"
+                android:layout_marginTop="16dp"
+                android:text="@string/ppc_steam_sign_in" />
+
+            <TextView
+                android:id="@+id/TVSteamSignInError"
+                android:layout_width="320dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:gravity="center"
+                android:textColor="#f87171"
+                android:textSize="14sp"
+                android:visibility="gone" />
+
+            <TextView
+                android:layout_width="320dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:gravity="center"
+                android:text="@string/ppc_steam_privacy"
+                android:textColor="?attr/colorSecondaryText"
+                android:textSize="12sp" />
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Working: connecting / signing in / waiting for approval -->
+    <LinearLayout
+        android:id="@+id/LLSteamProgress"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:visibility="gone">
+
+        <ProgressBar
+            android:layout_width="48dp"
+            android:layout_height="48dp" />
+
+        <TextView
+            android:id="@+id/TVSteamProgress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:gravity="center"
+            android:maxWidth="360dp"
+            android:textColor="?attr/colorPrimaryText"
+            android:textSize="16sp" />
+
+        <Button
+            android:id="@+id/BTSteamCancel"
+            style="@style/ButtonNeutral"
+            android:layout_marginTop="20dp"
+            android:paddingLeft="24dp"
+            android:paddingRight="24dp"
+            android:text="@string/cancel" />
+    </LinearLayout>
+
+    <!-- Signed in: the library -->
+    <LinearLayout
+        android:id="@+id/LLSteamLibrary"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingLeft="14dp"
+            android:paddingTop="8dp"
+            android:paddingRight="14dp">
+
+            <TextView
+                android:id="@+id/TVSteamAccount"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:ellipsize="end"
+                android:maxLines="2"
+                android:textColor="?attr/colorSecondaryText"
+                android:textSize="13sp" />
+
+            <EditText
+                android:id="@+id/ETSteamSearch"
+                style="@style/EditText"
+                android:layout_width="200dp"
+                android:hint="@string/ppc_steam_search"
+                android:imeOptions="actionSearch"
+                android:inputType="text|textNoSuggestions" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/TVSteamLibraryStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:padding="12dp"
+            android:textColor="?attr/colorSecondaryText"
+            android:textSize="14sp"
+            android:visibility="gone" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/RVSteamGames"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:clipToPadding="false"
+            android:padding="8dp"
+            android:scrollbars="vertical" />
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item android:icon="@drawable/ppc_icon_game" android:id="@+id/menu_item_library" android:title="@string/ppc_game_library" />
+        <item android:icon="@drawable/ppc_icon_cloud" android:id="@+id/menu_item_steam" android:title="@string/ppc_steam" />
+        <item android:icon="@drawable/icon_input_controls" android:id="@+id/menu_item_input_controls" android:title="@string/input_controls" />
+        <item android:icon="@drawable/icon_settings" android:id="@+id/menu_item_settings" android:title="@string/settings" />
+    </group>
+    <item android:title="@string/ppc_advanced">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item android:icon="@drawable/icon_shortcut" android:id="@+id/menu_item_shortcuts" android:title="@string/shortcuts" />
+                <item android:icon="@drawable/icon_container" android:id="@+id/menu_item_containers" android:title="@string/containers" />
+                <item android:icon="@drawable/icon_about" android:id="@+id/menu_item_about" android:title="@string/about" />
+            </group>
+        </menu>
+    </item>
+</menu>

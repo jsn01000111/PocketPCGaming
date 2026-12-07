@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/menu_item_ppc_import"
+        android:icon="@drawable/ppc_icon_add"
+        android:title="@string/ppc_import_game"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/menu_item_ppc_default_quality"
+        android:title="@string/ppc_default_quality"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_item_ppc_use_monitor"
+        android:checkable="true"
+        android:title="@string/ppc_pref_use_monitor"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_item_ppc_tilt"
+        android:checkable="true"
+        android:title="@string/ppc_pref_tilt"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_item_ppc_auto_hide"
+        android:checkable="true"
+        android:title="@string/ppc_pref_auto_hide"
+        app:showAsAction="never" />
+</menu>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="320dp"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+    <TextView
+        android:id="@+id/TVSteamCodeMessage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="?attr/colorPrimaryText"
+        android:textSize="15sp" />
+
+    <EditText
+        android:id="@+id/ETSteamCode"
+        style="@style/EditText"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="12dp"
+        android:gravity="center"
+        android:inputType="textCapCharacters|textNoSuggestions"
+        android:letterSpacing="0.3"
+        android:maxLength="8"
+        android:textSize="22sp" />
+
+    <TextView
+        android:id="@+id/TVSteamCodeError"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="@string/ppc_steam_code_wrong"
+        android:textColor="#f87171"
+        android:textSize="13sp"
+        android:visibility="gone" />
+</LinearLayout>

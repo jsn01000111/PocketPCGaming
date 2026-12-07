@@ -1,0 +1,13 @@
+Steam compatibility files (Goldberg Steam Emulator, gbe_fork, LGPL-3.0)
+https://github.com/Detanup01/gbe_fork
+
+Put these two files in this folder, then rebuild the app:
+
+  steam_api.dll     <- from emu-win-release.7z : release/regular/x86/steam_api.dll
+  steam_api64.dll   <- from emu-win-release.7z : release/regular/x64/steam_api64.dll
+
+Tested with release "release-2026_08_23" (emu-win-release.7z,
+SHA-256 812dd5f6edd3f175219cc9836e55c1ef4154854a00fb0a6ff197254b85579baf).
+Open the .7z with 7-Zip (https://www.7-zip.org).
+
+Without these files the app still works; only the "Steam compatibility" option is unavailable.

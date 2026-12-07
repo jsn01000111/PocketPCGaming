@@ -1,0 +1,817 @@
+{
+ "version": 1,
+ "games": [
+  {
+   "genre": "RACING",
+   "titles": [
+    "need for speed most wanted",
+    "nfs most wanted",
+    "nfsmw"
+   ],
+   "exes": [
+    "speed.exe"
+   ]
+  },
+  {
+   "genre": "RACING",
+   "titles": [
+    "need for speed underground",
+    "nfs underground"
+   ],
+   "exes": [
+    "speed.exe",
+    "speed2.exe"
+   ]
+  },
+  {
+   "genre": "RACING",
+   "titles": [
+    "need for speed carbon",
+    "nfs carbon"
+   ],
+   "exes": [
+    "nfsc.exe"
+   ]
+  },
+  {
+   "genre": "RACING",
+   "titles": [
+    "need for speed hot pursuit",
+    "nfs hot pursuit"
+   ],
+   "exes": [
+    "nfshp2.exe"
+   ]
+  },
+  {
+   "genre": "RACING",
+   "titles": [
+    "need for speed",
+    "porsche unleashed",
+    "high stakes"
+   ],
+   "exes": []
+  },
+  {
+   "genre": "RACING",
+   "titles": [
+    "flatout"
+   ],
+   "exes": [
+    "flatout.exe",
+    "flatout2.exe"
+   ]
+  },
+  {
+   "genre": "RACING",
+   "titles": [
+    "trackmania"
+   ],
+   "exes": [
+    "tmforever.exe",
+    "trackmania.exe"
+   ]
+  },
+  {
+   "genre": "RACING",
+   "titles": [
+    "re-volt",
+    "revolt"
+   ],
+   "exes": [
+    "revolt.exe"
+   ]
+  },
+  {
+   "genre": "RACING",
+   "titles": [
+    "live for speed"
+   ],
+   "exes": [
+    "lfs.exe"
+   ]
+  },
+  {
+   "genre": "RACING",
+   "titles": [
+    "midtown madness"
+   ],
+   "exes": [
+    "midtown2.exe"
+   ]
+  },
+  {
+   "genre": "RACING",
+   "titles": [
+    "colin mcrae",
+    "richard burns rally",
+    "test drive",
+    "burnout",
+    "juiced",
+    "crazy taxi",
+    "moto racer",
+    "motogp",
+    "carmageddon",
+    "street racing syndicate",
+    "toca",
+    "nascar",
+    "grid",
+    "dirt",
+    "rally",
+    "1nsane",
+    "london racer",
+    "beach life racer",
+    "chase hq",
+    "outrun",
+    "road rash",
+    "f1 challenge",
+    "grand prix"
+   ],
+   "exes": []
+  },
+  {
+   "genre": "ACTION",
+   "titles": [
+    "counter-strike",
+    "counter strike",
+    "cstrike",
+    "condition zero"
+   ],
+   "exes": [
+    "hl.exe",
+    "cstrike.exe",
+    "czero.exe"
+   ]
+  },
+  {
+   "genre": "ACTION",
+   "titles": [
+    "half-life",
+    "half life",
+    "opposing force",
+    "blue shift"
+   ],
+   "exes": [
+    "hl.exe",
+    "hl2.exe"
+   ]
+  },
+  {
+   "genre": "ACTION",
+   "titles": [
+    "grand theft auto",
+    "gta san andreas",
+    "gta vice city",
+    "gta iii",
+    "gta 3"
+   ],
+   "exes": [
+    "gta_sa.exe",
+    "gta-vc.exe",
+    "gta3.exe",
+    "testapp.exe"
+   ]
+  },
+  {
+   "genre": "ACTION",
+   "titles": [
+    "max payne"
+   ],
+   "exes": [
+    "maxpayne.exe",
+    "maxpayne2.exe"
+   ]
+  },
+  {
+   "genre": "ACTION",
+   "titles": [
+    "call of duty"
+   ],
+   "exes": [
+    "codsp.exe",
+    "codmp.exe",
+    "cod2sp_s.exe",
+    "cod2mp_s.exe",
+    "iw3sp.exe",
+    "iw3mp.exe",
+    "coduosp.exe"
+   ]
+  },
+  {
+   "genre": "ACTION",
+   "titles": [
+    "medal of honor"
+   ],
+   "exes": [
+    "mohaa.exe",
+    "moh_spearhead.exe",
+    "moh_breakthrough.exe"
+   ]
+  },
+  {
+   "genre": "ACTION",
+   "titles": [
+    "quake"
+   ],
+   "exes": [
+    "quake.exe",
+    "quake2.exe",
+    "quake3.exe",
+    "glquake.exe",
+    "winquake.exe"
+   ]
+  },
+  {
+   "genre": "ACTION",
+   "titles": [
+    "doom"
+   ],
+   "exes": [
+    "doom3.exe",
+    "gzdoom.exe",
+    "doom95.exe"
+   ]
+  },
+  {
+   "genre": "ACTION",
+   "titles": [
+    "unreal tournament",
+    "unreal gold",
+    "unreal"
+   ],
+   "exes": [
+    "unrealtournament.exe",
+    "unreal.exe",
+    "ut2004.exe",
+    "ut2003.exe"
+   ]
+  },
+  {
+   "genre": "ACTION",
+   "titles": [
+    "far cry"
+   ],
+   "exes": [
+    "farcry.exe"
+   ]
+  },
+  {
+   "genre": "ACTION",
+   "titles": [
+    "f.e.a.r",
+    "fear"
+   ],
+   "exes": [
+    "fear.exe"
+   ]
+  },
+  {
+   "genre": "ACTION",
+   "titles": [
+    "serious sam"
+   ],
+   "exes": [
+    "sam.exe",
+    "seriousSam.exe"
+   ]
+  },
+  {
+   "genre": "ACTION",
+   "titles": [
+    "return to castle wolfenstein",
+    "wolfenstein"
+   ],
+   "exes": [
+    "wolfsp.exe",
+    "wolfmp.exe"
+   ]
+  },
+  {
+   "genre": "ACTION",
+   "titles": [
+    "deus ex"
+   ],
+   "exes": [
+    "deusex.exe"
+   ]
+  },
+  {
+   "genre": "ACTION",
+   "titles": [
+    "hitman"
+   ],
+   "exes": [
+    "hitman2.exe",
+    "hitmancontracts.exe",
+    "hitmanbloodmoney.exe"
+   ]
+  },
+  {
+   "genre": "ACTION",
+   "titles": [
+    "mafia"
+   ],
+   "exes": []
+  },
+  {
+   "genre": "ACTION",
+   "titles": [
+    "project igi",
+    "igi 2",
+    "i.g.i"
+   ],
+   "exes": [
+    "igi.exe",
+    "igi2.exe"
+   ]
+  },
+  {
+   "genre": "ACTION",
+   "titles": [
+    "battlefield 1942",
+    "battlefield vietnam",
+    "battlefield 2"
+   ],
+   "exes": [
+    "bf1942.exe",
+    "bfvietnam.exe",
+    "bf2.exe"
+   ]
+  },
+  {
+   "genre": "ACTION",
+   "titles": [
+    "s.t.a.l.k.e.r",
+    "stalker"
+   ],
+   "exes": [
+    "xr_3da.exe"
+   ]
+  },
+  {
+   "genre": "ACTION",
+   "titles": [
+    "halo"
+   ],
+   "exes": [
+    "halo.exe",
+    "halom.exe"
+   ]
+  },
+  {
+   "genre": "ACTION",
+   "titles": [
+    "painkiller",
+    "postal",
+    "vietcong",
+    "delta force",
+    "rainbow six",
+    "ghost recon",
+    "splinter cell",
+    "prince of persia",
+    "tomb raider",
+    "devil may cry",
+    "resident evil",
+    "bully",
+    "manhunt",
+    "the punisher",
+    "no one lives forever",
+    "soldier of fortune",
+    "star wars jedi",
+    "jedi outcast",
+    "jedi academy",
+    "battlefield",
+    "crysis",
+    "bioshock",
+    "left 4 dead",
+    "portal",
+    "metro 2033",
+    "borderlands",
+    "dead space",
+    "just cause",
+    "spider-man",
+    "brothers in arms",
+    "men of war"
+   ],
+   "exes": []
+  },
+  {
+   "genre": "STRATEGY",
+   "titles": [
+    "red alert 2",
+    "yuri's revenge",
+    "yuris revenge"
+   ],
+   "exes": [
+    "ra2.exe",
+    "ra2md.exe",
+    "game.exe",
+    "gamemd.exe"
+   ]
+  },
+  {
+   "genre": "STRATEGY",
+   "titles": [
+    "command & conquer",
+    "command and conquer",
+    "tiberian sun",
+    "generals",
+    "zero hour",
+    "red alert"
+   ],
+   "exes": [
+    "generals.exe",
+    "game.exe",
+    "sun.exe",
+    "c&c95.exe",
+    "ra95.exe"
+   ]
+  },
+  {
+   "genre": "STRATEGY",
+   "titles": [
+    "warcraft"
+   ],
+   "exes": [
+    "war3.exe",
+    "warcraft iii.exe",
+    "frozen throne.exe",
+    "warcraft ii bne.exe"
+   ]
+  },
+  {
+   "genre": "STRATEGY",
+   "titles": [
+    "starcraft"
+   ],
+   "exes": [
+    "starcraft.exe"
+   ]
+  },
+  {
+   "genre": "STRATEGY",
+   "titles": [
+    "diablo"
+   ],
+   "exes": [
+    "diablo ii.exe",
+    "diablo.exe",
+    "game.exe"
+   ]
+  },
+  {
+   "genre": "STRATEGY",
+   "titles": [
+    "age of empires",
+    "age of kings",
+    "the conquerors"
+   ],
+   "exes": [
+    "empires.exe",
+    "empires2.exe",
+    "age2_x1.exe",
+    "empiresx.exe"
+   ]
+  },
+  {
+   "genre": "STRATEGY",
+   "titles": [
+    "age of mythology"
+   ],
+   "exes": [
+    "aom.exe",
+    "aomx.exe"
+   ]
+  },
+  {
+   "genre": "STRATEGY",
+   "titles": [
+    "heroes of might and magic",
+    "heroes iii",
+    "heroes 3"
+   ],
+   "exes": [
+    "heroes3.exe",
+    "h3hota.exe"
+   ]
+  },
+  {
+   "genre": "STRATEGY",
+   "titles": [
+    "stronghold"
+   ],
+   "exes": [
+    "stronghold.exe",
+    "stronghold crusader.exe"
+   ]
+  },
+  {
+   "genre": "STRATEGY",
+   "titles": [
+    "the sims",
+    "simcity",
+    "sim city"
+   ],
+   "exes": [
+    "sims.exe",
+    "simcity 4.exe"
+   ]
+  },
+  {
+   "genre": "STRATEGY",
+   "titles": [
+    "plants vs zombies",
+    "plants vs. zombies"
+   ],
+   "exes": [
+    "plantsvszombies.exe",
+    "popcapgame1.exe"
+   ]
+  },
+  {
+   "genre": "STRATEGY",
+   "titles": [
+    "fallout"
+   ],
+   "exes": [
+    "fallout2.exe",
+    "falloutw.exe",
+    "fallout2hr.exe"
+   ]
+  },
+  {
+   "genre": "STRATEGY",
+   "titles": [
+    "civilization",
+    "rise of nations",
+    "empire earth",
+    "rollercoaster tycoon",
+    "theme hospital",
+    "zoo tycoon",
+    "settlers",
+    "cossacks",
+    "commandos",
+    "total war",
+    "baldur's gate",
+    "baldurs gate",
+    "icewind dale",
+    "planescape",
+    "dungeon keeper",
+    "sacred",
+    "titan quest",
+    "torchlight",
+    "company of heroes",
+    "dawn of war",
+    "homeworld",
+    "tropico",
+    "anno",
+    "caesar",
+    "pharaoh",
+    "zeus",
+    "worms",
+    "lemmings",
+    "zuma",
+    "monkey island",
+    "broken sword",
+    "syberia",
+    "grim fandango",
+    "sam & max",
+    "myst",
+    "minesweeper",
+    "solitaire",
+    "chess",
+    "tycoon",
+    "x-com",
+    "xcom",
+    "jagged alliance",
+    "heroes",
+    "majesty",
+    "dune",
+    "total annihilation",
+    "kohan",
+    "ragnarok",
+    "mu online",
+    "lineage"
+   ],
+   "exes": []
+  },
+  {
+   "genre": "PLATFORMER",
+   "titles": [
+    "rayman"
+   ],
+   "exes": [
+    "rayman2.exe",
+    "rayman3.exe",
+    "rayman.exe"
+   ]
+  },
+  {
+   "genre": "PLATFORMER",
+   "titles": [
+    "cave story",
+    "doukutsu"
+   ],
+   "exes": [
+    "doukutsu.exe"
+   ]
+  },
+  {
+   "genre": "PLATFORMER",
+   "titles": [
+    "metal slug"
+   ],
+   "exes": [
+    "mslug.exe",
+    "metalslug.exe"
+   ]
+  },
+  {
+   "genre": "PLATFORMER",
+   "titles": [
+    "3d pinball",
+    "space cadet"
+   ],
+   "exes": [
+    "pinball.exe"
+   ]
+  },
+  {
+   "genre": "PLATFORMER",
+   "titles": [
+    "sonic",
+    "mega man",
+    "megaman",
+    "contra",
+    "super meat boy",
+    "braid",
+    "limbo",
+    "castlevania",
+    "cuphead",
+    "shovel knight",
+    "hollow knight",
+    "celeste",
+    "mortal kombat",
+    "street fighter",
+    "king of fighters",
+    "tekken",
+    "bomberman",
+    "pac-man",
+    "pacman",
+    "tetris",
+    "prince of persia classic",
+    "commander keen",
+    "duke nukem 2",
+    "jazz jackrabbit",
+    "earthworm jim",
+    "aladdin",
+    "lion king",
+    "crash bandicoot",
+    "spyro"
+   ],
+   "exes": []
+  },
+  {
+   "genre": "GAMEPAD",
+   "titles": [
+    "fifa",
+    "pro evolution soccer",
+    "winning eleven",
+    "pes 20",
+    "pes6",
+    "nba 2k",
+    "nba live",
+    "nhl",
+    "madden",
+    "naruto",
+    "dragon ball",
+    "sonic adventure",
+    "lego"
+   ],
+   "exes": [
+    "fifa.exe",
+    "pes6.exe",
+    "pes2013.exe",
+    "pes2017.exe"
+   ]
+  }
+ ],
+ "keywords": {
+  "STRATEGY": [
+   "craft",
+   "conquer",
+   "command",
+   "empire",
+   "kingdom",
+   "civiliz",
+   "tycoon",
+   "sim",
+   "strategy",
+   "tactic",
+   "heroes",
+   "settler",
+   "war3",
+   "diablo",
+   "rpg",
+   "quest",
+   "legend",
+   "dungeon",
+   "chess",
+   "card",
+   "puzzle",
+   "solitaire",
+   "mahjong",
+   "adventure",
+   "detective",
+   "mystery",
+   "manager",
+   "city",
+   "colony",
+   "defense",
+   "defence",
+   "tower"
+  ],
+  "RACING": [
+   "racing",
+   "racer",
+   "race",
+   "rally",
+   "speed",
+   "nfs",
+   "kart",
+   "drift",
+   "motor",
+   "moto",
+   "grandprix",
+   "f1",
+   "truck",
+   "traffic",
+   "drive",
+   "driver",
+   "turbo",
+   "nitro",
+   "street",
+   "road",
+   "car",
+   "bike"
+  ],
+  "ACTION": [
+   "strike",
+   "shoot",
+   "shooter",
+   "sniper",
+   "gun",
+   "war",
+   "combat",
+   "battle",
+   "soldier",
+   "commando",
+   "assault",
+   "army",
+   "doom",
+   "quake",
+   "fps",
+   "ops",
+   "force",
+   "mission",
+   "zombie",
+   "alien",
+   "dead",
+   "hunt",
+   "hitman",
+   "ninja",
+   "assassin",
+   "killer",
+   "fight"
+  ],
+  "PLATFORMER": [
+   "mario",
+   "sonic",
+   "jump",
+   "platform",
+   "arcade",
+   "pinball",
+   "bros",
+   "adventures of",
+   "jumper",
+   "runner",
+   "pac",
+   "fighter",
+   "kombat",
+   "fighting"
+  ],
+  "GAMEPAD": [
+   "soccer",
+   "football",
+   "fifa",
+   "pes",
+   "basketball",
+   "nba",
+   "hockey",
+   "tennis",
+   "golf",
+   "baseball",
+   "sports"
+  ]
+ }
+}
