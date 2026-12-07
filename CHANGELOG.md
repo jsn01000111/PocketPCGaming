@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased
+- Neo Geo layout: COIN now presses 3 and 5, START presses 1 and Enter, matching NeoRAGEx (3 / 1) and MAME-style emulators (5 / 1). Unedited copies of the old layout update automatically.
+
 ## Unreleased — new layouts and per-game controls (Claude)
 - Fighting, RPG / Adventure, Flight / Driving sim and Neo Geo / Arcade emulator on-screen layouts, chosen automatically by game type.
 - Neo Geo layout: D-pad, A B C D in the Neo Geo arc, A+B and C+D combo buttons, Coin, Start, Esc. Detects NeoRAGEx, Kawaks, Nebula and FinalBurn.
