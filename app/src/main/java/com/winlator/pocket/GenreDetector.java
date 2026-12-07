@@ -148,7 +148,8 @@ public class GenreDetector {
         String[] words = text.split("[^a-z0-9]+");
         GameGenre bestGenre = null;
         int bestHits = 0;
-        for (GameGenre genre : new GameGenre[]{GameGenre.STRATEGY, GameGenre.RACING, GameGenre.ACTION, GameGenre.PLATFORMER, GameGenre.GAMEPAD}) {
+        for (GameGenre genre : GameGenre.values()) {
+            if (genre == GameGenre.NONE) continue;
             ArrayList<String> list = keywords.get(genre);
             if (list == null) continue;
             int hits = 0;

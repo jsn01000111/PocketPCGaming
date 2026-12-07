@@ -9,7 +9,7 @@ import com.winlator.inputcontrols.InputControlsManager;
 import java.io.File;
 import java.io.IOException;
 
-/** Installs the Pocket PC Gaming controls layouts (racing, action, strategy, platformer) into the profiles folder. */
+/** Installs the Pocket PC Gaming controls layouts (racing, action, strategy, platformer, fighting, RPG, sim) into the profiles folder. */
 public final class PresetControls {
     private static final String ASSET_DIR = "pocket/profiles";
 

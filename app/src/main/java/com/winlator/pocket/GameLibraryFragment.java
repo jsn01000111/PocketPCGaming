@@ -37,6 +37,7 @@ import com.winlator.ContainerDetailFragment;
 import com.winlator.MainActivity;
 import com.winlator.R;
 import com.winlator.XServerDisplayActivity;
+import com.winlator.InputControlsFragment;
 import com.winlator.container.Container;
 import com.winlator.contentdialog.ContentDialog;
 import com.winlator.contentdialog.ShortcutSettingsDialog;
@@ -192,20 +193,40 @@ public class GameLibraryFragment extends Fragment {
         // Only games that ship steam_api DLLs need Steam compatibility.
         File folder = gameFolder(game);
         menu.getMenu().findItem(R.id.menu_item_ppc_steam_compat).setVisible(folder != null && !SteamCompat.findSteamApiDlls(folder).isEmpty());
+        menu.getMenu().findItem(R.id.menu_item_ppc_reset_controls).setVisible(GameLibrary.hasOwnControls(game));
         menu.setOnMenuItemClickListener((item) -> {
             if ("Compatibility / black screen".contentEquals(item.getTitle())) { CompatibilityTools.game(requireActivity(), game.shortcut, () -> play(game)); return true; }
             if ("Runtime Manager".contentEquals(item.getTitle())) { CompatibilityTools.runtime(requireActivity(), game.shortcut); return true; }
             int id = item.getItemId();
             if (id == R.id.menu_item_ppc_play) play(game);
+            else if (id == R.id.menu_item_ppc_edit_controls) editControls(game);
+            else if (id == R.id.menu_item_ppc_reset_controls) resetControls(game);
             else if (id == R.id.menu_item_ppc_type) chooseGenre(game);
             else if (id == R.id.menu_item_ppc_display) new DisplaySettingsDialog(requireContext(), game.shortcut, null).show();
             else if (id == R.id.menu_item_ppc_cover) pickCover(game);
             else if (id == R.id.menu_item_ppc_steam_compat) showSteamCompat(game, folder);
-            else if (id == R.id.menu_item_ppc_settings) PocketGameSettings.open(requireActivity(), game.shortcut, () -> play(game), () -> new ShortcutSettingsDialog(requireContext(), game.shortcut, this::refresh).show());
+            else if (id == R.id.menu_item_ppc_settings) PocketGameSettings.open(requireActivity(), game.shortcut, () -> play(game), () -> new ShortcutSettingsDialog(requireContext(), game.shortcut, this::refresh).show(), () -> editControls(game));
             else if (id == R.id.menu_item_ppc_remove) confirmRemove(game);
             return true;
         });
         menu.show();
+    }
+
+    /** Opens Input Controls on this game's own copy of its layout: on-screen buttons and gamepad mapping. */
+    private void editControls(GameLibrary.Game game) {
+        int profileId = library.ensureOwnControls(game);
+        if (profileId <= 0) {
+            AppUtils.showToast(requireContext(), R.string.ppc_controls_error);
+            return;
+        }
+        AppUtils.showToast(requireContext(), getString(R.string.ppc_controls_own_hint, game.getName()));
+        ((MainActivity)requireActivity()).showFragment(new InputControlsFragment(profileId));
+    }
+
+    private void resetControls(GameLibrary.Game game) {
+        library.resetControls(game);
+        AppUtils.showToast(requireContext(), getString(R.string.ppc_controls_reset_done, getString(game.genre.labelResId)));
+        refresh();
     }
 
     /** The game's own folder: the one the app copied it to, or the folder of its .exe. */

@@ -449,7 +449,7 @@
    ]
   },
   {
-   "genre": "STRATEGY",
+   "genre": "RPG",
    "titles": [
     "diablo"
    ],
@@ -529,7 +529,7 @@
    ]
   },
   {
-   "genre": "STRATEGY",
+   "genre": "RPG",
    "titles": [
     "fallout"
    ],
@@ -552,14 +552,7 @@
     "cossacks",
     "commandos",
     "total war",
-    "baldur's gate",
-    "baldurs gate",
-    "icewind dale",
-    "planescape",
     "dungeon keeper",
-    "sacred",
-    "titan quest",
-    "torchlight",
     "company of heroes",
     "dawn of war",
     "homeworld",
@@ -588,10 +581,7 @@
     "majesty",
     "dune",
     "total annihilation",
-    "kohan",
-    "ragnarok",
-    "mu online",
-    "lineage"
+    "kohan"
    ],
    "exes": []
   },
@@ -651,10 +641,6 @@
     "shovel knight",
     "hollow knight",
     "celeste",
-    "mortal kombat",
-    "street fighter",
-    "king of fighters",
-    "tekken",
     "bomberman",
     "pac-man",
     "pacman",
@@ -694,6 +680,279 @@
     "pes2013.exe",
     "pes2017.exe"
    ]
+  },
+  {
+   "genre": "FIGHTING",
+   "titles": [
+    "street fighter"
+   ],
+   "exes": []
+  },
+  {
+   "genre": "FIGHTING",
+   "titles": [
+    "tekken"
+   ],
+   "exes": []
+  },
+  {
+   "genre": "FIGHTING",
+   "titles": [
+    "mortal kombat"
+   ],
+   "exes": []
+  },
+  {
+   "genre": "FIGHTING",
+   "titles": [
+    "king of fighters",
+    "kof"
+   ],
+   "exes": []
+  },
+  {
+   "genre": "FIGHTING",
+   "titles": [
+    "guilty gear"
+   ],
+   "exes": []
+  },
+  {
+   "genre": "FIGHTING",
+   "titles": [
+    "soulcalibur",
+    "soul calibur"
+   ],
+   "exes": []
+  },
+  {
+   "genre": "FIGHTING",
+   "titles": [
+    "dragon ball fighterz"
+   ],
+   "exes": []
+  },
+  {
+   "genre": "FIGHTING",
+   "titles": [
+    "blazblue"
+   ],
+   "exes": []
+  },
+  {
+   "genre": "FIGHTING",
+   "titles": [
+    "injustice"
+   ],
+   "exes": []
+  },
+  {
+   "genre": "FIGHTING",
+   "titles": [
+    "dead or alive"
+   ],
+   "exes": []
+  },
+  {
+   "genre": "RPG",
+   "titles": [
+    "baldur's gate",
+    "baldurs gate"
+   ],
+   "exes": []
+  },
+  {
+   "genre": "RPG",
+   "titles": [
+    "icewind dale"
+   ],
+   "exes": []
+  },
+  {
+   "genre": "RPG",
+   "titles": [
+    "planescape torment"
+   ],
+   "exes": []
+  },
+  {
+   "genre": "RPG",
+   "titles": [
+    "neverwinter nights"
+   ],
+   "exes": [
+    "nwmain.exe"
+   ]
+  },
+  {
+   "genre": "RPG",
+   "titles": [
+    "elder scrolls",
+    "morrowind",
+    "oblivion",
+    "skyrim"
+   ],
+   "exes": [
+    "morrowind.exe",
+    "oblivion.exe",
+    "tesv.exe"
+   ]
+  },
+  {
+   "genre": "RPG",
+   "titles": [
+    "the witcher",
+    "witcher"
+   ],
+   "exes": [
+    "witcher.exe"
+   ]
+  },
+  {
+   "genre": "RPG",
+   "titles": [
+    "dragon age"
+   ],
+   "exes": []
+  },
+  {
+   "genre": "RPG",
+   "titles": [
+    "torchlight"
+   ],
+   "exes": []
+  },
+  {
+   "genre": "RPG",
+   "titles": [
+    "titan quest"
+   ],
+   "exes": []
+  },
+  {
+   "genre": "RPG",
+   "titles": [
+    "divinity original sin",
+    "divine divinity"
+   ],
+   "exes": []
+  },
+  {
+   "genre": "RPG",
+   "titles": [
+    "pillars of eternity"
+   ],
+   "exes": []
+  },
+  {
+   "genre": "RPG",
+   "titles": [
+    "gothic"
+   ],
+   "exes": []
+  },
+  {
+   "genre": "RPG",
+   "titles": [
+    "sacred"
+   ],
+   "exes": []
+  },
+  {
+   "genre": "SIM",
+   "titles": [
+    "flight simulator",
+    "flight sim"
+   ],
+   "exes": [
+    "fs9.exe",
+    "fsx.exe"
+   ]
+  },
+  {
+   "genre": "SIM",
+   "titles": [
+    "ace combat"
+   ],
+   "exes": []
+  },
+  {
+   "genre": "SIM",
+   "titles": [
+    "il-2 sturmovik",
+    "il 2 sturmovik"
+   ],
+   "exes": []
+  },
+  {
+   "genre": "SIM",
+   "titles": [
+    "strike fighters"
+   ],
+   "exes": []
+  },
+  {
+   "genre": "SIM",
+   "titles": [
+    "falcon 4"
+   ],
+   "exes": []
+  },
+  {
+   "genre": "SIM",
+   "titles": [
+    "euro truck simulator"
+   ],
+   "exes": [
+    "eurotrucks2.exe"
+   ]
+  },
+  {
+   "genre": "SIM",
+   "titles": [
+    "american truck simulator"
+   ],
+   "exes": [
+    "amtrucks.exe"
+   ]
+  },
+  {
+   "genre": "SIM",
+   "titles": [
+    "farming simulator"
+   ],
+   "exes": []
+  },
+  {
+   "genre": "SIM",
+   "titles": [
+    "bus simulator",
+    "omsi"
+   ],
+   "exes": []
+  },
+  {
+   "genre": "SIM",
+   "titles": [
+    "train simulator"
+   ],
+   "exes": []
+  },
+  {
+   "genre": "SIM",
+   "titles": [
+    "combat flight simulator"
+   ],
+   "exes": []
+  },
+  {
+   "genre": "RPG",
+   "titles": [
+    "ragnarok",
+    "mu online",
+    "lineage"
+   ],
+   "exes": []
   }
  ],
  "keywords": {
@@ -711,17 +970,11 @@
    "heroes",
    "settler",
    "war3",
-   "diablo",
-   "rpg",
-   "quest",
-   "legend",
-   "dungeon",
    "chess",
    "card",
    "puzzle",
    "solitaire",
    "mahjong",
-   "adventure",
    "detective",
    "mystery",
    "manager",
@@ -781,8 +1034,7 @@
    "hitman",
    "ninja",
    "assassin",
-   "killer",
-   "fight"
+   "killer"
   ],
   "PLATFORMER": [
    "mario",
@@ -795,10 +1047,7 @@
    "adventures of",
    "jumper",
    "runner",
-   "pac",
-   "fighter",
-   "kombat",
-   "fighting"
+   "pac"
   ],
   "GAMEPAD": [
    "soccer",
@@ -812,6 +1061,55 @@
    "golf",
    "baseball",
    "sports"
+  ],
+  "FIGHTING": [
+   "fighter",
+   "fighters",
+   "kombat",
+   "fighting",
+   "fight",
+   "tekken",
+   "brawl",
+   "boxing",
+   "wrestling",
+   "karate",
+   "kung"
+  ],
+  "RPG": [
+   "diablo",
+   "rpg",
+   "quest",
+   "legend",
+   "legends",
+   "dungeon",
+   "dungeons",
+   "adventure",
+   "scrolls",
+   "souls",
+   "dragon",
+   "witcher",
+   "fallout",
+   "saga",
+   "chronicles",
+   "fantasy",
+   "hero"
+  ],
+  "SIM": [
+   "flight",
+   "pilot",
+   "aircraft",
+   "airplane",
+   "plane",
+   "jet",
+   "simulator",
+   "sim2",
+   "combat flight",
+   "ace",
+   "airport",
+   "bus",
+   "train",
+   "tractor",
+   "farming"
   ]
  }
 }
