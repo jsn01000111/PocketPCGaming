@@ -1,7 +1,8 @@
 # Changelog
 
 ## Unreleased — new layouts and per-game controls (Claude)
-- Fighting, RPG / Adventure and Flight / Driving sim on-screen layouts, chosen automatically by game type.
+- Fighting, RPG / Adventure, Flight / Driving sim and Neo Geo / Arcade emulator on-screen layouts, chosen automatically by game type.
+- Neo Geo layout: D-pad, A B C D in the Neo Geo arc, A+B and C+D combo buttons, Coin, Start, Esc. Detects NeoRAGEx, Kawaks, Nebula and FinalBurn.
 - Edit controls & mapping: each game gets its own editable copy of its layout and gamepad mapping; Reset controls goes back.
 - Game settings → Controller → Open layout editor now edits the game's own copy, not the shared layout.
 

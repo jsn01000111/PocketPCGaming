@@ -400,6 +400,7 @@
     <string name="ppc_genre_fighting">Fighting</string>
     <string name="ppc_genre_rpg">RPG / Adventure</string>
     <string name="ppc_genre_sim">Flight / Driving sim</string>
+    <string name="ppc_genre_neogeo">Neo Geo / Arcade emulator</string>
     <string name="ppc_genre_gamepad">Gamepad / Sports</string>
     <string name="ppc_genre_none">No on-screen controls</string>
     <string name="ppc_play">Play</string>

@@ -26,7 +26,7 @@ external monitor play and tools for games that show a black screen.
 | Import from folder / .zip / .7z / .exe, copied to `C:\Games\` or played in place from a mapped drive | `pocket/GameImporter.java` |
 | Finds the game's main .exe (skips setup, uninstallers, redistributables, crash reporters) | `pocket/ExeDetector.java` |
 | Detects the game type offline and picks matching on-screen controls | `pocket/GenreDetector.java`, `assets/pocket/known_games.json` |
-| 7 control layouts: Racing, Action/Shooter, Strategy/Mouse, Arcade/Platformer, Fighting, RPG/Adventure, Flight/Driving sim, plus Winlator's Virtual Gamepad | `assets/pocket/profiles/*.icp` |
+| 8 control layouts: Racing, Action/Shooter, Strategy/Mouse, Arcade/Platformer, Fighting, RPG/Adventure, Flight/Driving sim, Neo Geo / Arcade emulator, plus Winlator's Virtual Gamepad | `assets/pocket/profiles/*.icp` |
 | Per-game controls: **Edit controls & mapping** gives a game its own copy of its layout to edit, plus gamepad mapping; **Reset controls** goes back | `pocket/GameLibrary.java` |
 | Optional physical button → keyboard mapping per game, with export/import | `pocket/PocketGameSettings.java` |
 | **External monitor play**: game on the USB-C/HDMI display, phone becomes touchpad + control bar (Esc, Keyboard, Menu, Exit) | `pocket/ExternalDisplayController.java` |
@@ -72,7 +72,7 @@ This is for running games you own without the Steam client on a phone. It does n
 ## Adding games to the detection list
 
 Edit `app/src/main/assets/pocket/known_games.json`, e.g. `{"genre": "RACING", "titles": ["my game"], "exes": ["mygame.exe"]}`.
-Types: `RACING`, `ACTION`, `STRATEGY`, `PLATFORMER`, `FIGHTING`, `RPG`, `SIM`, `GAMEPAD`, `NONE`.
+Types: `RACING`, `ACTION`, `STRATEGY`, `PLATFORMER`, `FIGHTING`, `RPG`, `SIM`, `NEOGEO`, `GAMEPAD`, `NONE`.
 
 ## License
 

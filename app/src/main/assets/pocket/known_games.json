@@ -953,6 +953,30 @@
     "lineage"
    ],
    "exes": []
+  },
+  {
+   "genre": "NEOGEO",
+   "titles": [
+    "neoragex",
+    "neo geo",
+    "neo-geo",
+    "neogeo",
+    "kawaks",
+    "winkawaks",
+    "nebula",
+    "final burn",
+    "finalburn",
+    "fbneo"
+   ],
+   "exes": [
+    "neoragex.exe",
+    "winkawaks.exe",
+    "kawaks.exe",
+    "nebula.exe",
+    "fba.exe",
+    "fbneo64.exe",
+    "fbneo.exe"
+   ]
   }
  ],
  "keywords": {
@@ -1110,6 +1134,14 @@
    "train",
    "tractor",
    "farming"
+  ],
+  "NEOGEO": [
+   "neoragex",
+   "neogeo",
+   "kawaks",
+   "nebula",
+   "finalburn",
+   "fbneo"
   ]
  }
 }
