@@ -8,8 +8,25 @@ android {
         applicationId 'com.winlator'
         minSdkVersion 26
         targetSdkVersion 28
-        versionCode 33
-        versionName "1.0.0 (Winlator 11.2)"
+        versionCode 34
+        versionName "1.3.0 (Winlator 11.2)"
+    }
+
+    // Release signing: put your private key details in keystore.properties (never committed, see RELEASING.md).
+    // Without that file, release builds are left unsigned.
+    def keystorePropsFile = rootProject.file('keystore.properties')
+    def keystoreProps = new Properties()
+    if (keystorePropsFile.exists()) keystorePropsFile.withInputStream { keystoreProps.load(it) }
+
+    signingConfigs {
+        if (keystorePropsFile.exists()) {
+            release {
+                storeFile rootProject.file(keystoreProps['storeFile'])
+                storePassword keystoreProps['storePassword']
+                keyAlias keystoreProps['keyAlias']
+                keyPassword keystoreProps['keyPassword']
+            }
+        }
     }
 
     buildTypes {
@@ -18,6 +35,17 @@ android {
             // (JavaSteam, protobuf, Kotlin) need keep rules; release builds below still shrink.
             minifyEnabled false
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+
+            ndk {
+                abiFilters 'arm64-v8a'
+            }
+        }
+        release {
+            // Same code as the tested debug build: shrinking stays off until the Steam libraries have
+            // been tested with it.
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+            if (keystorePropsFile.exists()) signingConfig signingConfigs.release
 
             ndk {
                 abiFilters 'arm64-v8a'
